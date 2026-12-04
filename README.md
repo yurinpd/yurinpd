@@ -26,7 +26,7 @@
 
 <p align=“center”><details> 
   <summary>  <img src="assets/IMG_5078.png" width="50"alt="yurinpd"></summary>
-lots of thanks for all the titles!!! <33
+非常感谢你们 我可爱的小熊猫们 🍗
    <img src="assets/IMG_5076.jpeg" width="95%"alt="yurinpd"> by pony-town-nominations
   <img src="assets/IMG_5555.jpeg" width="95%"alt="yurinpd"> by pt-walk-of-fame
       <img src="assets/IMG_5501.jpeg" width="95%"alt="yurinpd"> by piddlesjet
