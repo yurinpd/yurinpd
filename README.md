@@ -17,7 +17,7 @@
 
 [fluffle](https://fluffle.cc/lasangredesancho)
 [ata](https://bloodhail.atabook.org)
-[patreon](https://patreon.com/cw/hazella)
+[straw](https://hhaveanicelife.straw.page)
 [guns](https://guns.lol/silliestsylvia)
 
 </div>
